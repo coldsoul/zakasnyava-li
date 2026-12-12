@@ -1,0 +1,70 @@
+{
+  "days": [
+    {
+      "date": "2026-12-01",
+      "pct": 100.0,
+      "snapshots_expected": 4320,
+      "snapshots_ok": 4320
+    },
+    {
+      "date": "2026-12-02",
+      "pct": 99.9,
+      "snapshots_expected": 4320,
+      "snapshots_ok": 4316
+    },
+    {
+      "date": "2026-12-03",
+      "pct": 100.0,
+      "snapshots_expected": 4320,
+      "snapshots_ok": 4320
+    },
+    {
+      "date": "2026-12-04",
+      "pct": 100.0,
+      "snapshots_expected": 4320,
+      "snapshots_ok": 4320
+    },
+    {
+      "date": "2026-12-05",
+      "pct": 100.0,
+      "snapshots_expected": 4320,
+      "snapshots_ok": 4320
+    },
+    {
+      "date": "2026-12-06",
+      "pct": 100.0,
+      "snapshots_expected": 4320,
+      "snapshots_ok": 4320
+    },
+    {
+      "date": "2026-12-07",
+      "pct": 99.9,
+      "snapshots_expected": 4320,
+      "snapshots_ok": 4317
+    },
+    {
+      "date": "2026-12-08",
+      "pct": 100.0,
+      "snapshots_expected": 4320,
+      "snapshots_ok": 4320
+    },
+    {
+      "date": "2026-12-09",
+      "pct": 99.7,
+      "snapshots_expected": 4320,
+      "snapshots_ok": 4309
+    },
+    {
+      "date": "2026-12-10",
+      "pct": 100.0,
+      "snapshots_expected": 4320,
+      "snapshots_ok": 4320
+    },
+    {
+      "date": "2026-12-11",
+      "pct": 98.6,
+      "snapshots_expected": 4320,
+      "snapshots_ok": 4260
+    }
+  ]
+}
