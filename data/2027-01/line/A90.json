@@ -1,0 +1,383 @@
+{
+  "caveats": [],
+  "distribution_buckets": [
+    {
+      "count": 626,
+      "label": "<-1m"
+    },
+    {
+      "count": 1699,
+      "label": "-1..2m"
+    },
+    {
+      "count": 118,
+      "label": "2..5m"
+    },
+    {
+      "count": 6,
+      "label": "5..10m"
+    },
+    {
+      "count": 27,
+      "label": "10..15m"
+    },
+    {
+      "count": 8,
+      "label": "15+m"
+    }
+  ],
+  "heatmap": [
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      0.6,
+      0.9,
+      -0.3,
+      -0.1,
+      -0.4,
+      -0.1,
+      -0.1,
+      0.1,
+      -0.7,
+      -0.1,
+      -0.9,
+      -0.1,
+      -0.1,
+      -0.1,
+      -0.0,
+      -0.1,
+      -0.1,
+      -0.4,
+      -0.7
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  ],
+  "meta": {
+    "line_id": "A90",
+    "name": "413",
+    "type": "bus"
+  },
+  "per_direction": {
+    "0": {
+      "distribution_buckets": [
+        {
+          "count": 626,
+          "label": "<-1m"
+        },
+        {
+          "count": 1699,
+          "label": "-1..2m"
+        },
+        {
+          "count": 118,
+          "label": "2..5m"
+        },
+        {
+          "count": 6,
+          "label": "5..10m"
+        },
+        {
+          "count": 27,
+          "label": "10..15m"
+        },
+        {
+          "count": 8,
+          "label": "15+m"
+        }
+      ],
+      "grade": "B",
+      "heatmap": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          0.6,
+          0.9,
+          -0.3,
+          -0.1,
+          -0.4,
+          -0.1,
+          -0.1,
+          0.1,
+          -0.7,
+          -0.1,
+          -0.9,
+          -0.1,
+          -0.1,
+          -0.1,
+          -0.0,
+          -0.1,
+          -0.1,
+          -0.4,
+          -0.7
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "median": -0.1,
+      "ontime_pct": 71.6,
+      "p90": 1.6,
+      "sample_n": 2484,
+      "score": 81.8,
+      "served_pct": 100.0,
+      "weekly": [
+        {
+          "median": -0.1,
+          "p90": 1.6,
+          "week_start": "2026-12-28"
+        }
+      ]
+    }
+  },
+  "weekly": [
+    {
+      "median": -0.1,
+      "p90": 1.6,
+      "week_start": "2026-12-28"
+    }
+  ]
+}

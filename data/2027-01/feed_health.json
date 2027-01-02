@@ -1,0 +1,10 @@
+{
+  "days": [
+    {
+      "date": "2027-01-01",
+      "pct": 98.5,
+      "snapshots_expected": 4320,
+      "snapshots_ok": 4254
+    }
+  ]
+}

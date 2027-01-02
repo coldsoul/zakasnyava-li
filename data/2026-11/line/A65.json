@@ -1,0 +1,423 @@
+{
+  "caveats": [],
+  "distribution_buckets": [
+    {
+      "count": 447,
+      "label": "<-1m"
+    },
+    {
+      "count": 1967,
+      "label": "-1..2m"
+    },
+    {
+      "count": 376,
+      "label": "2..5m"
+    },
+    {
+      "count": 18,
+      "label": "5..10m"
+    },
+    {
+      "count": 0,
+      "label": "10..15m"
+    },
+    {
+      "count": 0,
+      "label": "15+m"
+    }
+  ],
+  "heatmap": [
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      0.3,
+      0.4,
+      -0.0,
+      0.0,
+      -0.7,
+      null,
+      null,
+      0.8,
+      -0.2,
+      0.0,
+      -0.2,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      0.3,
+      0.7,
+      0.1,
+      0.7,
+      1.1,
+      null,
+      null,
+      1.0,
+      0.7,
+      0.7,
+      0.1,
+      null,
+      null,
+      null,
+      null
+    ]
+  ],
+  "meta": {
+    "line_id": "A65",
+    "name": "103",
+    "type": "bus"
+  },
+  "per_direction": {
+    "0": {
+      "distribution_buckets": [
+        {
+          "count": 447,
+          "label": "<-1m"
+        },
+        {
+          "count": 1967,
+          "label": "-1..2m"
+        },
+        {
+          "count": 376,
+          "label": "2..5m"
+        },
+        {
+          "count": 18,
+          "label": "5..10m"
+        },
+        {
+          "count": 0,
+          "label": "10..15m"
+        },
+        {
+          "count": 0,
+          "label": "15+m"
+        }
+      ],
+      "grade": "A",
+      "heatmap": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          0.3,
+          0.4,
+          -0.0,
+          0.0,
+          -0.7,
+          null,
+          null,
+          0.8,
+          -0.2,
+          0.0,
+          -0.2,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          0.3,
+          0.7,
+          0.1,
+          0.7,
+          1.1,
+          null,
+          null,
+          1.0,
+          0.7,
+          0.7,
+          0.1,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "median": 0.3,
+      "ontime_pct": 78.7,
+      "p90": 2.4,
+      "sample_n": 2808,
+      "score": 87.3,
+      "served_pct": 100.0,
+      "weekly": [
+        {
+          "median": 1.4,
+          "p90": 3.4,
+          "week_start": "2026-10-26"
+        },
+        {
+          "median": -0.8,
+          "p90": 0.5,
+          "week_start": "2026-11-02"
+        },
+        {
+          "median": 0.3,
+          "p90": 1.6,
+          "week_start": "2026-11-09"
+        },
+        {
+          "median": 0.3,
+          "p90": 2.6,
+          "week_start": "2026-11-16"
+        },
+        {
+          "median": 1.0,
+          "p90": 2.7,
+          "week_start": "2026-11-23"
+        }
+      ]
+    }
+  },
+  "weekly": [
+    {
+      "median": 1.4,
+      "p90": 3.4,
+      "week_start": "2026-10-26"
+    },
+    {
+      "median": -0.8,
+      "p90": 0.5,
+      "week_start": "2026-11-02"
+    },
+    {
+      "median": 0.3,
+      "p90": 1.6,
+      "week_start": "2026-11-09"
+    },
+    {
+      "median": 0.3,
+      "p90": 2.6,
+      "week_start": "2026-11-16"
+    },
+    {
+      "median": 1.0,
+      "p90": 2.7,
+      "week_start": "2026-11-23"
+    }
+  ]
+}
